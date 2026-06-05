@@ -50,7 +50,7 @@ const HeroSection = () => {
                 <button className={BtnStyle.primaryBtn}>Contact Me</button>
               </a>
 
-              <a href="/MERN-Stack_developer_akashMia.pdf" download>
+              <a href="https://drive.google.com/file/d/1AY6x6tldUB3WkTgR5b_EVjVGRw59t01D/view?usp=sharing" download>
                 <button className={BtnStyle.secondaryBtn}>
                   Download Resume
                 </button>
